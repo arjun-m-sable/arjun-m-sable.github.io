@@ -1,280 +1,242 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Arjun Sable: business analysis, data and integrations across public sector, reinsurance, health tech and manufacturing.">
-<title>Arjun Sable</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Arjun Sable, Technical Business Analyst</title>
+<meta name="description" content="Arjun Sable is a Technical Business Analyst in Phoenix, Arizona. I turn complex policy into clear requirements, checked data and tested releases, for systems in government, insurance and healthcare. Selected work: statewide Summer EBT ($70M+ a summer) for 600,000+ children, statewide reporting, global reinsurance integrations, an AI chatbot for a clinic and a Lean Six Sigma redesign.">
+<meta name="author" content="Arjun Sable">
+<link rel="canonical" href="https://arjunsable-ba.github.io/">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="Plain-text summary for AI agents">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Arjun Sable, Technical Business Analyst">
+<meta property="og:description" content="I make sure the software does what the rule says. I turn complex policy into clear requirements, checked data and tested releases, for systems in government, insurance and healthcare.">
+<meta property="og:url" content="https://arjunsable-ba.github.io/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://arjunsable-ba.github.io/", "mainEntity": {"@type": "Person", "name": "Arjun Sable", "jobTitle": "Technical Business Analyst", "description": "I turn complex policy into clear requirements, checked data and tested releases, for systems in government, insurance and healthcare.", "url": "https://arjunsable-ba.github.io/", "sameAs": ["https://www.linkedin.com/in/arjunsable"], "address": {"@type": "PostalAddress", "addressLocality": "Phoenix", "addressRegion": "AZ", "addressCountry": "US"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Syracuse University"}, {"@type": "CollegeOrUniversity", "name": "Savitribai Phule Pune University"}], "knowsAbout": ["Business analysis", "Requirements engineering", "Policy to system translation", "SQL", "Data validation", "Power BI", "System integrations", "APIs", "User acceptance testing", "Agile and Scrum", "Lean Six Sigma", "Government benefits systems", "Reinsurance", "AI implementation"], "seeks": {"@type": "Demand", "description": "AI implementation, solutions and technical business analyst roles in the US or remote"}}}, {"@context": "https://schema.org", "@type": "ItemList", "name": "Selected work", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "CreativeWork", "name": "Statewide Summer EBT", "description": "Getting the right $120 grocery benefit to the right child, exactly once.", "url": "https://arjunsable-ba.github.io/#sebt"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "CreativeWork", "name": "Statewide reporting", "description": "One shared data model in place of a separate report for every district.", "url": "https://arjunsable-ba.github.io/#report"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "CreativeWork", "name": "Global reinsurance integrations", "description": "Compliance-critical integrations for a reinsurance platform serving three regions.", "url": "https://arjunsable-ba.github.io/#rga"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "CreativeWork", "name": "AI chatbot for a clinic", "description": "An AI chatbot that lets patients message and book across a multi-location clinic.", "url": "https://arjunsable-ba.github.io/#chat"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "CreativeWork", "name": "Shop-floor redesign", "description": "Lean Six Sigma on inventory and order fulfillment at an equipment manufacturer.", "url": "https://arjunsable-ba.github.io/#lss"}}]}, {"@context": "https://schema.org", "@type": "HowTo", "name": "How Arjun Sable turns a rule into working software", "step": [{"@type": "HowToStep", "position": 1, "name": "Read the rule", "text": "I start with the policy or contract, not the screen, and list every decision it forces before anything is built. Methods: Policy breakdown, Stakeholder interviews."}, {"@type": "HowToStep", "position": 2, "name": "Decide what matters first", "text": "Not everything ships at once. Must, Should, Could and Won't keep scope honest and trade-offs visible. Methods: MoSCoW, As-Is / To-Be."}, {"@type": "HowToStep", "position": 3, "name": "Write it so it can be tested", "text": "Each requirement becomes a worked example engineers can build and testers can check. Methods: User stories, Given / When / Then."}, {"@type": "HowToStep", "position": 4, "name": "Check the data, not just the screen", "text": "Data is wrong until it is checked. I run SQL checks before files move to the next system. Methods: SQL validation, Data profiling."}, {"@type": "HowToStep", "position": 5, "name": "Prove it before release", "text": "Every requirement traces to a test and a result, so sign-off is a fact, not a feeling. Methods: Traceability matrix, UAT."}]}]</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap">
-<style>
-/* Layout: the page reads like well-kept documentation. Section labels sit in a left margin, content on the right; every project uses the same Problem / Approach / Outcome record. One column on phones. */
-:root {
-  --bg: #f7f8f7;
-  --surface: #ffffff;
-  --fg: #141a18;
-  --muted: #5d6763;
-  --faint: #8a938f;
-  --line: #dde2df;
-  --accent: #1f3a8a;
-  --accent-soft: #e9edf8;
-  --font-display: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:wght@500&display=swap">
+<style>:root{color-scheme:light dark;
+--paper:light-dark(#FAF8F3,#121212);--ink:light-dark(#121212,#FAF8F3);--muted:light-dark(#6B6760,#A39E94);
+--mist:light-dark(#D8D4CB,#3A3833);--card:light-dark(#FFFFFF,#1C1B19);--soft:light-dark(#F3F0E8,#181715);--sun:#F2C230;
+--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:10px 14px;border-radius:8px;z-index:9}
+.skip:focus{left:12px}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(20px,5vw,56px);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--mist)}
+.brand{font:500 20px/1 var(--serif);text-decoration:none;letter-spacing:-.01em;min-height:44px;display:flex;align-items:center}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{font-size:14px;text-decoration:none;color:var(--muted);padding:0 10px;min-height:44px;display:flex;align-items:center;border-radius:8px}
+nav a:hover{color:var(--ink)}
+.band{padding:clamp(64px,9vw,112px) 0;border-top:1px solid var(--mist)}
+.band.hero{border-top:0;padding-top:clamp(48px,7vw,88px)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+.lbl{font:500 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 14px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;margin:0}
+h1{font-size:clamp(34px,5.2vw,52px);line-height:1.1;max-width:14ch}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15}
+h3{font-size:24px;line-height:1.25}
+h4{font:600 13px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 6px}
+.sub{color:var(--muted);margin:10px 0 0;max-width:52ch}
+.hg{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.ground{display:block;position:relative;width:96px;height:2px;background:var(--ink);margin:28px 0 40px}
+.ground::after{content:"";position:absolute;left:18px;top:10px;width:60px;height:6px;background:radial-gradient(circle,var(--sun) 2.6px,transparent 3.1px) 0 0/12px 6px repeat-x}
+.lede{font-size:18px;line-height:1.6;max-width:44ch;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--ink)}
+.btn:hover{opacity:.88}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--mist)}
+.btn.o:hover{border-color:var(--ink);opacity:1}
+.who{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.who .lbl{margin:0;line-height:1.6}
+.avatar{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--mist);font:500 22px/1 var(--serif);color:var(--ink);object-fit:cover}
+.srcs{margin:18px 0 0;font-size:13px;color:var(--muted)}
+.srcs a{color:var(--muted);text-underline-offset:3px}
+.srcs a:hover{color:var(--ink)}
+/* project card stack */
+.fan{list-style:none;margin:0;padding:0;position:relative;height:380px}
+.fan li{position:absolute;left:calc(var(--i)*40px);top:calc(var(--i)*56px);width:min(340px,78%);transform:rotate(calc(-3deg + var(--i)*1deg));transition:transform .25s ease;z-index:var(--i)}
+.fan a{display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:150px;padding:18px 20px;border-radius:var(--r);background:var(--c);color:#FAF8F3;text-decoration:none;box-shadow:0 10px 30px -14px rgba(18,18,18,.55);border:1px solid rgba(250,248,243,.08)}
+.fan b{font:500 19px/1.25 var(--serif)}
+.fan strong{font:500 30px/1 var(--serif);display:flex;flex-direction:column;gap:6px}
+.fan small{font:400 13px/1.3 var(--sans);opacity:.75}
+.fan li:not(:last-child) strong{visibility:hidden}
+.fan li:hover{transform:rotate(0) translateY(-10px);z-index:9}
+.fan li:hover strong{visibility:visible}
+@media (prefers-color-scheme:dark){.fan a{border-color:var(--mist)}}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:clamp(48px,7vw,80px) 0 0;padding-top:28px;border-top:1px solid var(--mist)}
+.sum div{display:flex;flex-direction:column-reverse;gap:4px}
+.sum dt{color:var(--muted);font-size:14px}
+.sum dd{margin:0;font:500 clamp(26px,3vw,34px)/1.1 var(--serif)}
+/* cases */
+.cases{display:grid;gap:24px;margin-top:40px}
+.case{background:var(--card);border:1px solid var(--mist);border-radius:var(--r);padding:clamp(22px,3.4vw,40px);scroll-margin-top:84px}
+.cg{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,4vw,56px)}
+.tl{color:var(--muted);margin:10px 0 0}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:20px 16px;margin:26px 0 0}
+.figs div{display:flex;flex-direction:column-reverse;gap:2px;padding-top:12px;border-top:1px solid var(--mist)}
+.figs dt{font-size:13px;line-height:1.4;color:var(--muted)}
+.figs dd{margin:0;font:500 clamp(22px,2.4vw,28px)/1.1 var(--serif);overflow-wrap:anywhere}
+.prob{margin:0 0 22px}
+.did{margin:0;padding-left:20px}
+.did li{margin:0 0 6px}
+.did li::marker{color:var(--muted)}
+.bts{margin-top:28px;border-top:1px solid var(--mist);padding-top:6px}
+.bts summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px}
+.bts summary::-webkit-details-marker{display:none}
+.bts summary{font:500 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.bts summary::after{content:"+";font:400 22px/1 var(--sans);color:var(--muted);transition:transform .2s}
+.bts[open] summary::after{transform:rotate(45deg)}
+.pipe{list-style:none;counter-reset:s;margin:8px 0 4px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.pipe li{counter-increment:s;background:var(--soft);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.pipe li::before{content:counter(s,decimal-leading-zero);font:500 12px/1 var(--mono);color:var(--muted)}
+.pipe b{font-weight:600;font-size:15px}
+.pipe span{font-size:14px;color:var(--muted);line-height:1.5}
+/* how it works */
+.steps{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:clamp(48px,7vw,88px)}
+.step{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,5vw,72px);align-items:center}
+.step:nth-child(even){grid-template-columns:1.25fr 1fr}
+.step:nth-child(even) .st{order:2}
+.st h3{margin:0 0 10px}
+.st p{margin:0;max-width:44ch}
+.st .lbl{margin-bottom:10px}
+.meth{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px!important}
+.meth span{font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--mist);border-radius:999px;padding:8px 12px;color:var(--ink)}
+.step figure{margin:0;min-width:0}
+.win{background:#1C1B19;color:#FAF8F3;border:1px solid #3A3833;border-radius:12px;overflow:hidden;box-shadow:0 24px 48px -28px rgba(18,18,18,.6);font:400 13px/1.6 var(--mono)}
+.wbar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#121212;border-bottom:1px solid #3A3833}
+.wbar i{width:10px;height:10px;border-radius:50%;background:#3A3833}
+.wtab{margin-left:12px;color:#A39E94;font-size:12px;background:#1C1B19;border:1px solid #3A3833;border-radius:6px;padding:3px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wbody{padding:16px 18px;min-height:178px}
+.wbody.split{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;padding:0}
+.wbody.split .code{padding:16px 0 16px 18px}
+.code{margin:0;align-content:start;font:inherit;white-space:pre-wrap;display:grid;grid-template-columns:22px 1fr;column-gap:12px;overflow-wrap:anywhere}
+.ln{color:#6B6760;text-align:right;user-select:none}
+.code b{color:#FAF8F3;font-weight:600}
+.lc{color:#D8D4CB}
+.code mark{background:rgba(250,248,243,.14);color:#FAF8F3;border-radius:3px;padding:0 2px;box-shadow:inset 0 -1px 0 #A39E94}
+.ask{border-left:1px solid #3A3833;padding:16px 18px;background:#181715}
+.ask ul{margin:6px 0 12px;padding-left:16px;color:#FAF8F3}
+.ask li{margin:0 0 4px}
+.k{font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#A39E94;margin:0}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.board div{display:flex;flex-direction:column;gap:8px;background:#121212;border:1px solid #3A3833;border-radius:8px;padding:10px;min-height:140px}
+.chip{background:#2A2926;border-radius:6px;padding:6px 8px;font:400 12px/1.35 var(--sans);color:#FAF8F3}
+.board div:last-child .chip{text-decoration:line-through;color:#A39E94}
+.res{width:100%;border-collapse:collapse}
+.res th{font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#A39E94;text-align:left;padding:0 8px 8px 0;border-bottom:1px solid #3A3833}
+.res td{padding:9px 8px 9px 0;border-bottom:1px solid #2A2926;color:#D8D4CB}
+.res td:last-child{color:#FAF8F3;text-align:right}
+.res th:last-child{text-align:right}
+.foot{margin-top:12px;text-align:right}
+.kit{margin-top:clamp(56px,8vw,96px);padding-top:8px}
+.kit .mini{margin-top:0}
+.kit ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.kit li{background:var(--card);border:1px solid var(--mist);border-radius:999px;padding:9px 16px;font-size:14px}
+/* background */
+.mini{font:500 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:40px 0 4px}
+.roles{list-style:none;margin:0;padding:0}
+.roles li{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--mist)}
+.roles b{font-weight:600}
+.roles span{color:var(--muted)}
+/* contact */
+.contact{background:#121212;color:#FAF8F3;border-top:0}
+.contact p{color:#A39E94;margin:14px 0 0;max-width:52ch}
+.contact .btn{background:#FAF8F3;color:#121212;border-color:#FAF8F3}
+@media (prefers-color-scheme:dark){.contact{background:#1C1B19}}
+footer{padding:28px 0 40px}
+footer div{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,56px);display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+@media (max-width:860px){
+ .hg,.cg,.step{grid-template-columns:1fr}
+ .step:nth-child(even){grid-template-columns:1fr}
+ .step:nth-child(even) .st{order:0}
+ .fan{height:auto;display:grid;gap:10px}
+ .fan li{position:static;width:auto;transform:none}
+ .fan li:hover{transform:none}
+ .fan a{min-height:0;flex-direction:row;align-items:center;gap:16px;padding:14px 16px}
+ .fan b{font-size:17px}
+ .fan li strong,.fan li:not(:last-child) strong{visibility:visible;font-size:20px;text-align:right;flex-shrink:0}
+ .fan small{display:none}
+ .sum{grid-template-columns:1fr;gap:18px}
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #101413; --surface: #161b1a; --fg: #e9edeb; --muted: #a1aba7; --faint: #7a8581; --line: #283130;
-    --accent: #a5b8ff; --accent-soft: #1b2340; color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #101413; --surface: #161b1a; --fg: #e9edeb; --muted: #a1aba7; --faint: #7a8581; --line: #283130;
-  --accent: #a5b8ff; --accent-soft: #1b2340; color-scheme: dark;
-}
-
-* { box-sizing: border-box; }
-body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 1rem; line-height: 1.6; }
-.wrap { max-width: 64rem; margin: 0 auto; padding-inline: clamp(1rem, 5vw, 3rem); padding-block: 1.75rem 3rem; }
-a { color: var(--accent); text-underline-offset: 3px; }
-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
-p, dl, dd { margin: 0; }
-h1, h2, h3 { margin: 0; text-wrap: balance; font-weight: 400; }
-
-.label { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
-
-/* Header */
-.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
-.brand { font-family: var(--font-display); font-size: 1.2rem; font-weight: 500; text-decoration: none; color: var(--fg); }
-.top nav { display: flex; gap: 1.5rem; flex-wrap: wrap; font-size: 0.9rem; }
-.top nav a { color: var(--muted); text-decoration: none; }
-.top nav a:hover { color: var(--fg); }
-
-/* Hero */
-.hero { display: grid; gap: 1.75rem; padding-block: clamp(3.5rem, 11vw, 7rem) clamp(2.5rem, 7vw, 4.5rem); }
-.hero h1 { font-family: var(--font-display); font-size: clamp(2.1rem, 5.4vw, 3.9rem); line-height: 1.08; letter-spacing: -0.02em; max-width: 20ch; }
-.hero h1 em { color: var(--accent); }
-.cta { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-.btn { display: inline-flex; align-items: center; padding: 0.7rem 1.2rem; border-radius: 999px; font-weight: 500; font-size: 0.95rem; text-decoration: none; border: 1px solid var(--fg); }
-.btn.solid { background: var(--fg); color: var(--bg); }
-.btn.line { color: var(--fg); }
-.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
-.fact { padding: 1rem 1rem 0 0; display: grid; gap: 0.1rem; }
-.fact + .fact { padding-left: 1rem; border-left: 1px solid var(--line); }
-.fact b { font-family: var(--font-display); font-weight: 500; font-size: 1.6rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
-.fact span { font-size: 0.85rem; color: var(--muted); }
-@media (max-width: 640px) {
-  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .fact:nth-child(3) { padding-left: 0; border-left: 0; }
-  .fact:nth-child(n+3) { padding-top: 1rem; }
-}
-
-/* Sections */
-.section { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 2rem; padding-block: clamp(2.5rem, 6vw, 3.75rem); border-top: 1px solid var(--line); }
-.section > .label { padding-top: 0.45rem; }
-.body { display: grid; gap: 1.75rem; min-width: 0; }
-.lead { font-family: var(--font-display); font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 1.35; max-width: 34ch; }
-@media (max-width: 760px) {
-  .section { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
-  .section > .label { padding-top: 0; }
-}
-
-/* What I do */
-.defs { display: grid; }
-.def { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 1rem; padding-block: 0.85rem; border-top: 1px solid var(--line); align-items: baseline; }
-.def:first-child { border-top: 0; padding-top: 0.2rem; }
-.def dt { font-weight: 600; }
-.def dd { color: var(--muted); }
-@media (max-width: 560px) { .def { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; } }
-
-/* Work records */
-.records { display: grid; gap: 1rem; }
-.record { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: clamp(1.1rem, 3vw, 1.6rem); display: grid; gap: 1rem; }
-.record header { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem 1rem; flex-wrap: wrap; }
-.record h3 { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; font-weight: 500; }
-.record dl { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.45rem 1rem; }
-.record dt { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); padding-top: 0.2rem; }
-.record dd.out { color: var(--accent); font-weight: 500; }
-@media (max-width: 520px) { .record dl { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; } .record dd { margin-bottom: 0.5rem; } }
-
-/* Experience */
-.roles { display: grid; }
-.role { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.1rem 1.5rem; padding-block: 0.9rem; border-top: 1px solid var(--line); }
-.role:first-child { border-top: 0; padding-top: 0.2rem; }
-.role .title { font-weight: 600; }
-.role .org { color: var(--muted); grid-column: 1; }
-.role .when { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); grid-column: 2; grid-row: 1; white-space: nowrap; padding-top: 0.15rem; font-variant-numeric: tabular-nums; }
-@media (max-width: 520px) { .role { grid-template-columns: minmax(0, 1fr); } .role .when { grid-column: 1; grid-row: auto; } }
-
-/* Skills */
-.chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
-.chip { font-size: 0.88rem; padding: 0.3rem 0.75rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); }
-
-/* Contact */
-.closing { display: grid; gap: 1.5rem; padding-block: clamp(3.5rem, 9vw, 6rem); border-top: 1px solid var(--line); }
-.closing h2 { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; letter-spacing: -0.015em; }
-.closing h2 em { color: var(--accent); }
-footer { padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
-
-@media (prefers-reduced-motion: no-preference) {
-  .btn { transition: opacity 0.15s ease; }
-  .btn:hover { opacity: 0.85; }
-  .record { transition: border-color 0.2s ease; }
-  .record:hover { border-color: var(--accent); }
-}
+@media (max-width:560px){.wbody.split{grid-template-columns:1fr}.ask{border-left:0;border-top:1px solid #3A3833}.board{grid-template-columns:1fr 1fr}.board div{min-height:0}nav a:not(:last-child){display:none}.top{padding:8px 20px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
-<style>body{margin:0}img{max-width:100%}</style>
 </head>
 <body>
-
-<div class="wrap">
-
-  <header class="top">
-    <a class="brand" href="#">Arjun Sable</a>
-    <nav aria-label="Sections">
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <section class="hero" aria-label="Introduction">
-    <p class="label">Business Analysis · Data · Integrations</p>
-    <h1>Systems fail between what the business needed and what was built. <em>I work in that gap.</em></h1>
-    <div class="cta">
-      <a class="btn solid" href="#work">See the work</a>
-      <a class="btn line" href="https://www.linkedin.com/in/arjunsable" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-    <div class="facts" aria-label="At a glance">
-      <div class="fact"><b>9</b><span>years</span></div>
-      <div class="fact"><b>4</b><span>industries</span></div>
-      <div class="fact"><b>15+</b><span>production systems</span></div>
-      <div class="fact"><b>US · India</b><span>experience</span></div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="about-h">
-    <p class="label" id="about-h">About</p>
-    <div class="body">
-      <p class="lead">Business analyst across public sector, reinsurance, health tech and manufacturing. I turn complex requirements into systems engineering teams can build and business teams can trust.</p>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="do-h">
-    <p class="label" id="do-h">What I do</p>
-    <div class="body">
-      <dl class="defs">
-        <div class="def"><dt>Requirements</dt><dd>From conversation to testable spec</dd></div>
-        <div class="def"><dt>Data and reporting</dt><dd>Numbers people can trace</dd></div>
-        <div class="def"><dt>Integrations</dt><dd>Systems that connect, on schedule and compliant</dd></div>
-        <div class="def"><dt>Process</dt><dd>Fix the process, then automate it</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="section" id="work" aria-labelledby="work-h">
-    <p class="label" id="work-h">Selected work</p>
-    <div class="body">
-      <div class="records">
-
-        <article class="record">
-          <header><h3>Statewide benefits eligibility</h3><span class="label">Public sector</span></header>
-          <dl>
-            <dt>Problem</dt><dd>Eligibility data sat across several agencies.</dd>
-            <dt>Approach</dt><dd>Defined the pipeline, rules and payment reconciliation.</dd>
-            <dt>Outcome</dt><dd class="out">Hundreds of thousands of children a year · 70–80% less manual work</dd>
-          </dl>
-        </article>
-
-        <article class="record">
-          <header><h3>Statewide reporting</h3><span class="label">Public sector</span></header>
-          <dl>
-            <dt>Problem</dt><dd>Every district needed its own report.</dd>
-            <dt>Approach</dt><dd>Built one data model and 10 dashboards.</dd>
-            <dt>Outcome</dt><dd class="out">Any district in one click · reused for federal reporting</dd>
-          </dl>
-        </article>
-
-        <article class="record">
-          <header><h3>Global reinsurance integrations</h3><span class="label">Reinsurance</span></header>
-          <dl>
-            <dt>Problem</dt><dd>A platform on 3 continents needed compliance checks.</dd>
-            <dt>Approach</dt><dd>Delivered sanctions screening, document and data integrations.</dd>
-            <dt>Outcome</dt><dd class="out">Compliance-critical, in production</dd>
-          </dl>
-        </article>
-
-        <article class="record">
-          <header><h3>Health tech startup</h3><span class="label">Health tech</span></header>
-          <dl>
-            <dt>Problem</dt><dd>Small team, enterprise clients, no operations lead.</dd>
-            <dt>Approach</dt><dd>Ran operations and delivery, reporting to the CEO.</dd>
-            <dt>Outcome</dt><dd class="out">Specs shipped · customer chatbot launched</dd>
-          </dl>
-        </article>
-
-        <article class="record">
-          <header><h3>Shop-floor redesign</h3><span class="label">Manufacturing</span></header>
-          <dl>
-            <dt>Problem</dt><dd>Slow, error-prone lookups.</dd>
-            <dt>Approach</dt><dd>Lean Six Sigma redesign and a QR-code toolkit.</dd>
-            <dt>Outcome</dt><dd class="out">30 minutes to seconds · 30% less scrap</dd>
-          </dl>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="experience" aria-labelledby="exp-h">
-    <p class="label" id="exp-h">Experience</p>
-    <div class="body">
-      <div class="roles">
-        <div class="role"><span class="title">IT Technical Business Analyst</span><span class="org">Arizona Department of Education</span><span class="when">2023 – Now</span></div>
-        <div class="role"><span class="title">Senior IT Business Analyst</span><span class="org">Reinsurance Group of America</span><span class="when">2021 – 2023</span></div>
-        <div class="role"><span class="title">Business Process Analyst (Internship)</span><span class="org">Helpsy Health</span><span class="when">2021</span></div>
-        <div class="role"><span class="title">Lean Six Sigma Consultant (Internship)</span><span class="org">Feldmeier Equipment</span><span class="when">2020</span></div>
-        <div class="role"><span class="title">Business Analyst</span><span class="org">Calibre Research, Pune</span><span class="when">2017 – 2019</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="skills-h">
-    <p class="label" id="skills-h">Skills</p>
-    <div class="body">
-      <div class="chips">
-        <span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Data modeling</span><span class="chip">Tableau</span>
-        <span class="chip">REST APIs</span><span class="chip">Postman</span><span class="chip">Azure DevOps</span><span class="chip">Jira</span>
-        <span class="chip">Requirements engineering</span><span class="chip">BPMN</span><span class="chip">UAT</span><span class="chip">Lean Six Sigma</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="edu-h">
-    <p class="label" id="edu-h">Education</p>
-    <div class="body">
-      <div class="roles">
-        <div class="role"><span class="title">MS, Engineering &amp; Industrial Management</span><span class="org">Syracuse University</span><span class="when">2021</span></div>
-        <div class="role"><span class="title">B.E., Electronics &amp; Telecommunication</span><span class="org">Savitribai Phule Pune University</span><span class="when">2017</span></div>
-        <div class="role"><span class="title">Business Analytics, Certificate</span><span class="org">Harvard Business School Online</span><span class="when">2021</span></div>
-        <div class="role"><span class="title">Project Management, Professional Certificate</span><span class="org">Google</span><span class="when">2021</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="closing" id="contact" aria-labelledby="contact-h">
-    <p class="label">Contact</p>
-    <h2 id="contact-h">Have a complicated problem? <em>Let's talk.</em></h2>
-    <div class="cta"><a class="btn solid" href="https://www.linkedin.com/in/arjunsable" target="_blank" rel="noopener">Message me on LinkedIn</a></div>
-  </section>
-
-  <footer>
-    <span>Based in Phoenix · Open to roles in the US and India</span>
-    <span>Updated October 2026</span>
-  </footer>
-</div>
-
+<a class="skip" href="#work">Skip to selected work</a>
+<header class="top"><a class="brand" href="#top" aria-label="Arjun Sable, home">Arjun Sable</a><nav aria-label="Sections"><a href="#work">Work</a><a href="#how">How it works</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
+<section class="band hero" aria-labelledby="h1">
+ <div class="wrap"><div class="hg"><div>
+  <div class="who"><span class="avatar" role="img" aria-label="Arjun Sable">AS</span><p class="lbl">Technical Business Analyst<br>Phoenix, Arizona</p></div>
+  <h1 id="h1">I make sure the software does what the rule says.</h1>
+  <span class="ground" aria-hidden="true"></span>
+  <p class="lede">I turn complex policy into clear requirements, checked data and tested releases, for systems in government, insurance and healthcare.</p>
+  <div class="btns"><a class="btn" href="#work">See the work</a><a class="btn o" href="https://www.linkedin.com/in/arjunsable" rel="noopener">LinkedIn</a></div>
+ </div>
+ <ol class="fan" aria-label="Projects"><li style="--c:#5f5b55;--i:0"><a href="#sebt"><b>Statewide Summer EBT</b><strong>600,000+<small>children</small></strong></a></li><li style="--c:#4a4742;--i:1"><a href="#report"><b>Statewide reporting</b><strong>10<small>dashboards</small></strong></a></li><li style="--c:#36342f;--i:2"><a href="#rga"><b>Global reinsurance integrations</b><strong>3<small>regions served</small></strong></a></li><li style="--c:#24231f;--i:3"><a href="#chat"><b>AI chatbot for a clinic</b><strong>3<small>clinic systems connected</small></strong></a></li><li style="--c:#121212;--i:4"><a href="#lss"><b>Shop-floor redesign</b><strong>63%<small>more efficient fulfillment</small></strong></a></li></ol></div>
+ <dl class="sum"><div><dt>children reached by a statewide benefit</dt><dd>600,000+</dd></div><div><dt>on a global reinsurance platform</dt><dd>3 regions</dd></div><div><dt>government, insurance, health, manufacturing</dt><dd>4 industries</dd></div></dl>
+ </div>
+</section>
+<section class="band" id="work" aria-labelledby="work-h"><div class="wrap">
+ <h2 id="work-h">Selected work</h2><p class="sub">Five projects: the problem, what I did and what changed.</p>
+ <div class="cases"><article class="case" id="sebt" aria-labelledby="sebt-h">
+<div class="cg"><div><p class="lbl">Arizona Department of Education · 2023 to now</p><h3 id="sebt-h">Statewide Summer EBT</h3><p class="tl">Getting the right $120 grocery benefit to the right child, exactly once.</p>
+<dl class="figs"><div><dt>children</dt><dd>600,000+</dd></div><div><dt>in benefits a summer</dt><dd>$70M+</dd></div><div><dt>school districts</dt><dd>650+</dd></div><div><dt>per child</dt><dd>$120</dd></div></dl></div>
+<div><h4>The problem</h4><p class="prob">Enrollment data for every child came in from hundreds of districts, with duplicates, students enrolled in more than one place, and outdated addresses.</p><h4>What I did</h4><ul class="did"><li>Drove requirements with districts, the benefits agency (DES) and internal users to automate eligibility, deduplication and federal reporting.</li><li>Wrote the deduplication, multiple-enrollment, address-update and exclusion rules.</li><li>Built SQL queries and Excel templates that validate every extract before issuance files go out.</li><li>Ran UAT and worked with USDA and policy teams on federal reporting standards.</li></ul><p class="srcs">Public sources: <a href="https://www.kjzz.org/2024-06-04/content-1881804-federal-program-comes-az-first-time-provides-summer-grocery-money-low-income" rel="noopener">KJZZ, June 2024</a> · <a href="https://www.azed.gov/sunbucks" rel="noopener">ADE SUN Bucks</a></p></div></div>
+<details class="bts"><summary>Behind the screen</summary><ol class="pipe"><li><b>Collect</b><span>Enrollment data from every district</span></li><li><b>Decide</b><span>Eligibility and duplicate rules, applied once</span></li><li><b>Prove</b><span>Every file checked before it leaves</span></li><li><b>Deliver</b><span>Clean issuance files to the benefits agency</span></li></ol></details>
+</article><article class="case" id="report" aria-labelledby="report-h">
+<div class="cg"><div><p class="lbl">Arizona Department of Education · 2023 to now</p><h3 id="report-h">Statewide reporting</h3><p class="tl">One shared data model in place of a separate report for every district.</p>
+<dl class="figs"><div><dt>dashboards</dt><dd>10</dd></div><div><dt>shared data model</dt><dd>1</dd></div><div><dt>to any district</dt><dd>1 click</dd></div></dl></div>
+<div><h4>The problem</h4><p class="prob">Every district needed its own report, built and maintained separately.</p><h4>What I did</h4><ul class="did"><li>Built one shared data model and 10 dashboards on top of it.</li><li>Made any district&#x27;s report one click away.</li><li>The model was later reused for federal reporting.</li></ul></div></div>
+<details class="bts"><summary>Behind the screen</summary><ol class="pipe"><li><b>Gather</b><span>Statewide education data</span></li><li><b>Model</b><span>Built once, shared by all</span></li><li><b>Serve</b><span>Every district, one click away</span></li><li><b>Reuse</b><span>Picked up for federal reporting</span></li></ol></details>
+</article><article class="case" id="rga" aria-labelledby="rga-h">
+<div class="cg"><div><p class="lbl">Reinsurance Group of America · 2021 to 2023</p><h3 id="rga-h">Global reinsurance integrations</h3><p class="tl">Compliance-critical integrations for a reinsurance platform serving three regions.</p>
+<dl class="figs"><div><dt>regions served</dt><dd>3</dd></div><div><dt>integrations shipped</dt><dd>4</dd></div><div><dt>sanctions screening</dt><dd>OFAC</dd></div></dl></div>
+<div><h4>The problem</h4><p class="prob">An international reinsurance app for South Africa, the UK and the Middle East needed compliance checks and new integrations without breaking cession, claims or treaty work.</p><h4>What I did</h4><ul class="did"><li>Added OFAC sanctions screening, OnBase documents, Nightly jobs and SSDLC integrations.</li><li>Ran gap and As-Is/To-Be analysis across cession, claims, treaties and dashboards.</li><li>Served as Scrum Master and owned end-to-end testing: Postman and Swagger API tests, Jenkins regression, UAT.</li></ul></div></div>
+<details class="bts"><summary>Behind the screen</summary><ol class="pipe"><li><b>Read</b><span>Treaty contracts and cession policy</span></li><li><b>Translate</b><span>Stories a team can build and test</span></li><li><b>Test</b><span>API, regression and user acceptance</span></li><li><b>Run</b><span>In production for three regions</span></li></ol></details>
+</article><article class="case" id="chat" aria-labelledby="chat-h">
+<div class="cg"><div><p class="lbl">Helpsy Clinic · Operations internship · 2021</p><h3 id="chat-h">AI chatbot for a clinic</h3><p class="tl">An AI chatbot that lets patients message and book across a multi-location clinic.</p>
+<dl class="figs"><div><dt>clinic systems connected</dt><dd>3</dd></div><div><dt>clinic</dt><dd>Multi-site</dd></div></dl></div>
+<div><h4>The problem</h4><p class="prob">Patients needed a faster way to reach the clinic and book appointments, without breaking healthcare privacy rules.</p><h4>What I did</h4><ul class="did"><li>Worked across every department as an operations intern, reporting to the CEO.</li><li>Built an AI chatbot for patient messages and appointment scheduling.</li><li>Connected Okta sign-in, the health records system and medical billing through Node.js middleware.</li><li>Wrote the functional specs, with patient privacy built in.</li></ul></div></div>
+<details class="bts"><summary>Behind the screen</summary><ol class="pipe"><li><b>Ask</b><span>A patient messages or books</span></li><li><b>Answer</b><span>The bot replies or schedules</span></li><li><b>Secure</b><span>Middleware guards every handoff</span></li><li><b>Connect</b><span>Sign-in, health records, billing</span></li></ol></details>
+</article><article class="case" id="lss" aria-labelledby="lss-h">
+<div class="cg"><div><p class="lbl">Feldmeier Equipment · 2020</p><h3 id="lss-h">Shop-floor redesign</h3><p class="tl">Lean Six Sigma on inventory and order fulfillment at an equipment manufacturer.</p>
+<dl class="figs"><div><dt>more efficient fulfillment</dt><dd>63%</dd></div><div><dt>less scrap</dt><dd>30%</dd></div><div><dt>gain from the toolkit</dt><dd>85%</dd></div></dl></div>
+<div><h4>The problem</h4><p class="prob">Inventory and order fulfillment were slow, error-prone and producing scrap.</p><h4>What I did</h4><ul class="did"><li>Applied DMAIC, Lean and Kaizen, with analysis in Minitab.</li><li>Added one quality-check step, proven in a pilot before rollout.</li><li>Built a simple-UI toolkit, wrote SOPs and trained staff to keep the gains.</li></ul></div></div>
+<details class="bts"><summary>Behind the screen</summary><ol class="pipe"><li><b>Measure</b><span>Map how work really flows</span></li><li><b>Find</b><span>Trace scrap to its cause</span></li><li><b>Fix</b><span>Add one quality check</span></li><li><b>Hold</b><span>SOPs and training to keep it</span></li></ol></details>
+</article></div></div></section>
+<section class="band" id="how" aria-labelledby="how-h"><div class="wrap">
+ <h2 id="how-h">How it works</h2><p class="sub">The same five steps on every project, from a rule on paper to a release people trust. Examples below are illustrative.</p>
+ <ol class="steps"><li class="step"><div class="st"><p class="lbl">Step 01</p><h3>Read the rule</h3><p>I start with the policy or contract, not the screen, and list every decision it forces before anything is built.</p><p class="meth"><span>Policy breakdown</span><span>Stakeholder interviews</span></p></div><figure aria-label="Example: Read the rule"><div class="win"><div class="wbar"><i></i><i></i><i></i><span class="wtab">policy-4.2.md</span></div><div class="wbody split"><pre class="code"><span class="ln">1</span><span class="lc"><b># 4.2 Eligibility</b></span>
+<span class="ln">2</span><span class="lc">A participant may receive</span>
+<span class="ln">3</span><span class="lc"><mark>one payment</mark> per program</span>
+<span class="ln">4</span><span class="lc">period, if <mark>enrolled</mark> on the</span>
+<span class="ln">5</span><span class="lc"><mark>cut-off date</mark>.</span>
+</pre><div class="ask"><p class="k">Ask · decisions this rule forces</p><ul><li>Enrolled twice: which record wins?</li><li>What counts as "enrolled"?</li><li>Who owns the cut-off date?</li></ul><p class="k">3 open · 0 assumed</p></div></div></div></figure></li><li class="step"><div class="st"><p class="lbl">Step 02</p><h3>Decide what matters first</h3><p>Not everything ships at once. Must, Should, Could and Won&#x27;t keep scope honest and trade-offs visible.</p><p class="meth"><span>MoSCoW</span><span>As-Is / To-Be</span></p></div><figure aria-label="Example: Decide what matters first"><div class="win"><div class="wbar"><i></i><i></i><i></i><span class="wtab">priorities.board</span></div><div class="wbody"><div class="board"><div><p class="k">Must</p><span class="chip">One payment per person</span><span class="chip">Audit trail</span></div><div><p class="k">Should</p><span class="chip">Address updates</span></div><div><p class="k">Could</p><span class="chip">Status page</span></div><div><p class="k">Won't (now)</p><span class="chip">Manual override screen</span></div></div></div></div></figure></li><li class="step"><div class="st"><p class="lbl">Step 03</p><h3>Write it so it can be tested</h3><p>Each requirement becomes a worked example engineers can build and testers can check.</p><p class="meth"><span>User stories</span><span>Given / When / Then</span></p></div><figure aria-label="Example: Write it so it can be tested"><div class="win"><div class="wbar"><i></i><i></i><i></i><span class="wtab">REQ-042.feature</span></div><div class="wbody"><pre class="code"><span class="ln">1</span><span class="lc"><b>Scenario:</b> enrolled in two places</span>
+<span class="ln">2</span><span class="lc">  <b>Given</b> a person is in 2 files</span>
+<span class="ln">3</span><span class="lc">  <b>When</b>  the eligibility run ends</span>
+<span class="ln">4</span><span class="lc">  <b>Then</b>  exactly 1 payment exists</span>
+<span class="ln">5</span><span class="lc">  <b>And</b>   the other is logged</span>
+</pre></div></div></figure></li><li class="step"><div class="st"><p class="lbl">Step 04</p><h3>Check the data, not just the screen</h3><p>Data is wrong until it is checked. I run SQL checks before files move to the next system.</p><p class="meth"><span>SQL validation</span><span>Data profiling</span></p></div><figure aria-label="Example: Check the data, not just the screen"><div class="win"><div class="wbar"><i></i><i></i><i></i><span class="wtab">checks.sql · results</span></div><div class="wbody"><table class="res"><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>Duplicate people</td><td>0 ✓</td></tr><tr><td>Missing address</td><td>12 flagged</td></tr><tr><td>Payments ≠ eligible</td><td>0 ✓</td></tr><tr><td>File totals match</td><td>✓</td></tr></tbody></table></div></div></figure></li><li class="step"><div class="st"><p class="lbl">Step 05</p><h3>Prove it before release</h3><p>Every requirement traces to a test and a result, so sign-off is a fact, not a feeling.</p><p class="meth"><span>Traceability matrix</span><span>UAT</span></p></div><figure aria-label="Example: Prove it before release"><div class="win"><div class="wbar"><i></i><i></i><i></i><span class="wtab">traceability.xlsx</span></div><div class="wbody"><table class="res"><thead><tr><th>Req</th><th>Test</th><th>Status</th></tr></thead><tbody><tr><td>REQ-041</td><td>TC-118</td><td>Pass ✓</td></tr><tr><td>REQ-042</td><td>TC-119</td><td>Pass ✓</td></tr><tr><td>REQ-043</td><td>TC-120</td><td>Retest</td></tr></tbody></table><p class="k foot">Sign-off: 2 of 3 ready</p></div></div></figure></li></ol>
+ <div class="kit"><h3 class="mini">Methods I use</h3><ul><li>MoSCoW</li><li>As-Is / To-Be</li><li>User stories</li><li>Given / When / Then</li><li>Traceability matrix</li><li>SQL validation</li><li>UAT</li><li>Agile / Scrum</li><li>Lean Six Sigma</li><li>API testing (Postman)</li></ul></div></div></section>
+<section class="band" id="background" aria-labelledby="bg-h"><div class="wrap">
+ <h2 id="bg-h">Background</h2>
+ <h3 class="mini">Experience</h3><ul class="roles"><li><b>Technical Business Analyst</b><span>Arizona Department of Education · Jul 2023 to now</span></li><li><b>Senior IT Business Analyst</b><span>Reinsurance Group of America · Nov 2021 to Jul 2023</span></li><li><b>Operations Intern</b><span>Helpsy Clinic · Feb to Sep 2021</span></li><li><b>Lean Six Sigma Consultant (internship)</b><span>Feldmeier Equipment · Jan to May 2020</span></li></ul>
+ <h3 class="mini">Education</h3><ul class="roles"><li><b>MS, Engineering Management</b><span>Syracuse University</span></li><li><b>BE, Electronics and Telecommunication</b><span>Savitribai Phule Pune University</span></li><li><b>Business Analytics</b><span>Harvard Business School Online</span></li></ul></div></section>
+<section class="band contact" id="contact" aria-labelledby="ct-h"><div class="wrap">
+ <h2 id="ct-h">Have a rule that needs to become a system?</h2>
+ <p>Open to AI implementation, solutions and business analyst roles. US or remote.</p>
+ <div class="btns"><a class="btn" href="https://www.linkedin.com/in/arjunsable" rel="noopener">Message me on LinkedIn</a></div></div></section>
+</main>
+<footer><div><span>Arjun Sable · Phoenix, Arizona</span><span>Updated December 2026</span></div></footer>
 </body>
 </html>
