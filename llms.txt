@@ -1,0 +1,84 @@
+# Arjun Sable
+
+> Technical Business Analyst in Phoenix, Arizona. I make sure the software does what the rule says. I turn complex policy into clear requirements, checked data and tested releases, for systems in government, insurance and healthcare.
+
+Open to: AI implementation, solutions and technical business analyst roles in the US or remote.
+Contact: LinkedIn https://www.linkedin.com/in/arjunsable
+Website: https://arjunsable-ba.github.io/
+
+## Selected work
+
+### Statewide Summer EBT (Arizona Department of Education, 2023 to now)
+Getting the right $120 grocery benefit to the right child, exactly once.
+Key figures: 600,000+ children; $70M+ in benefits a summer; 650+ school districts; $120 per child (public sources: https://www.kjzz.org/2024-06-04/content-1881804-federal-program-comes-az-first-time-provides-summer-grocery-money-low-income, https://www.azed.gov/sunbucks)
+Problem: Enrollment data for every child came in from hundreds of districts, with duplicates, students enrolled in more than one place, and outdated addresses.
+What I did:
+- Drove requirements with districts, the benefits agency (DES) and internal users to automate eligibility, deduplication and federal reporting.
+- Wrote the deduplication, multiple-enrollment, address-update and exclusion rules.
+- Built SQL queries and Excel templates that validate every extract before issuance files go out.
+- Ran UAT and worked with USDA and policy teams on federal reporting standards.
+How it works: Collect → Decide → Prove → Deliver
+
+### Statewide reporting (Arizona Department of Education, 2023 to now)
+One shared data model in place of a separate report for every district.
+Key figures: 10 dashboards; 1 shared data model; 1 click to any district
+Problem: Every district needed its own report, built and maintained separately.
+What I did:
+- Built one shared data model and 10 dashboards on top of it.
+- Made any district's report one click away.
+- The model was later reused for federal reporting.
+How it works: Gather → Model → Serve → Reuse
+
+### Global reinsurance integrations (Reinsurance Group of America, 2021 to 2023)
+Compliance-critical integrations for a reinsurance platform serving three regions.
+Key figures: 3 regions served; 4 integrations shipped; OFAC sanctions screening
+Problem: An international reinsurance app for South Africa, the UK and the Middle East needed compliance checks and new integrations without breaking cession, claims or treaty work.
+What I did:
+- Added OFAC sanctions screening, OnBase documents, Nightly jobs and SSDLC integrations.
+- Ran gap and As-Is/To-Be analysis across cession, claims, treaties and dashboards.
+- Served as Scrum Master and owned end-to-end testing: Postman and Swagger API tests, Jenkins regression, UAT.
+How it works: Read → Translate → Test → Run
+
+### AI chatbot for a clinic (Helpsy Clinic, operations internship, 2021)
+An AI chatbot that lets patients message and book across a multi-location clinic.
+Key figures: 3 clinic systems connected; Multi-site clinic
+Problem: Patients needed a faster way to reach the clinic and book appointments, without breaking healthcare privacy rules.
+What I did:
+- Worked across every department as an operations intern, reporting to the CEO.
+- Built an AI chatbot for patient messages and appointment scheduling.
+- Connected Okta sign-in, the health records system and medical billing through Node.js middleware.
+- Wrote the functional specs, with patient privacy built in.
+How it works: Ask → Answer → Secure → Connect
+
+### Shop-floor redesign (Feldmeier Equipment, 2020)
+Lean Six Sigma on inventory and order fulfillment at an equipment manufacturer.
+Key figures: 63% more efficient fulfillment; 30% less scrap; 85% gain from the toolkit
+Problem: Inventory and order fulfillment were slow, error-prone and producing scrap.
+What I did:
+- Applied DMAIC, Lean and Kaizen, with analysis in Minitab.
+- Added one quality-check step, proven in a pilot before rollout.
+- Built a simple-UI toolkit, wrote SOPs and trained staff to keep the gains.
+How it works: Measure → Find → Fix → Hold
+
+## How it works
+
+1. Read the rule: I start with the policy or contract, not the screen, and list every decision it forces before anything is built. (Methods: Policy breakdown, Stakeholder interviews)
+2. Decide what matters first: Not everything ships at once. Must, Should, Could and Won't keep scope honest and trade-offs visible. (Methods: MoSCoW, As-Is / To-Be)
+3. Write it so it can be tested: Each requirement becomes a worked example engineers can build and testers can check. (Methods: User stories, Given / When / Then)
+4. Check the data, not just the screen: Data is wrong until it is checked. I run SQL checks before files move to the next system. (Methods: SQL validation, Data profiling)
+5. Prove it before release: Every requirement traces to a test and a result, so sign-off is a fact, not a feeling. (Methods: Traceability matrix, UAT)
+
+Methods: MoSCoW, As-Is / To-Be, User stories, Given / When / Then, Traceability matrix, SQL validation, UAT, Agile / Scrum, Lean Six Sigma, API testing (Postman)
+
+## Experience
+
+- Technical Business Analyst, Arizona Department of Education (Jul 2023 to now)
+- Senior IT Business Analyst, Reinsurance Group of America (Nov 2021 to Jul 2023)
+- Operations Intern, Helpsy Clinic (Feb to Sep 2021)
+- Lean Six Sigma Consultant (internship), Feldmeier Equipment (Jan to May 2020)
+
+## Education
+
+- MS, Engineering Management, Syracuse University
+- BE, Electronics and Telecommunication, Savitribai Phule Pune University
+- Business Analytics, Harvard Business School Online
