@@ -39,7 +39,7 @@ What I did:
 - Served as Scrum Master and owned end-to-end testing: Postman and Swagger API tests, Jenkins regression, UAT.
 How it works: Read → Translate → Test → Run
 
-### AI chatbot for a clinic (Helpsy Clinic, operations internship, 2021)
+### AI chatbot for a clinic (Helpsy Health, operations internship, 2021)
 An AI chatbot that lets patients message and book across a multi-location clinic.
 Key figures: 3 clinic systems connected; Multi-site clinic
 Problem: Patients needed a faster way to reach the clinic and book appointments, without breaking healthcare privacy rules.
@@ -74,7 +74,7 @@ Methods: MoSCoW, As-Is / To-Be, User stories, Given / When / Then, Traceability 
 
 - Technical Business Analyst, Arizona Department of Education (Jul 2023 to now)
 - Senior IT Business Analyst, Reinsurance Group of America (Nov 2021 to Jul 2023)
-- Operations Intern, Helpsy Clinic (Feb to Sep 2021)
+- Operations Intern (Business Systems & Product Operations), Helpsy Health (Feb to Sep 2021)
 - Lean Six Sigma Consultant (internship), Feldmeier Equipment (Jan to May 2020)
 
 ## Education
